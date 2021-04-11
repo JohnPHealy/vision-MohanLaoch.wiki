@@ -18,6 +18,7 @@ I decided to go with this for now.
 The inspiration for how the main mechanic would work code-wise was the cinemachie triggers. When you entered a certain area it would turn off a camera and the other on. My idea for the mechanic is to have when you press a button one object will turn off while another will turn on. This will act like your "ideal vision".
 
 **Smaller related ideas:**
+
 If you turn the vision back to "unideal" and you are caught inside an "unideal" object, you will be sent back to the beginning or to a checkpoint.
 
 Having a timer on this would be really nice and allow for a challenge to the narrative.
