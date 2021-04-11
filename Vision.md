@@ -19,5 +19,7 @@ The inspiration for how the main mechanic would work code-wise was the cinemachi
 
 **Smaller related ideas:**
 If you turn the vision back to "unideal" and you are caught inside an "unideal" object, you will be sent back to the beginning or to a checkpoint.
+
 Having a timer on this would be really nice and allow for a challenge to the narrative.
+
 Pared with a lens change or UI filter the objects turning off and on could lead to a unique game.
