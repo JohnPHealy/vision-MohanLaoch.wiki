@@ -39,22 +39,22 @@ Mouse sensitivity issue
 
 No Jump
 
--
+- I felt adding a jump function would remove the point of some of the puzzles I added.
 
 
 Enemies
 
--
+- I felt that enemies didn't suit the narrative aspect I was going for however, if I was to continue development on this game in later levels I would introduce enemies.
 
 
 "Some navigation that requires releasing V. You could just put a paperweight on V and do the whole thing"
 
--
+- You need to press "V" and now it only lasts a few seconds, and the player has a limited use.
 
 
 "maybe a bit more knowledge on why where im walking around"
 
--
+- I plan on adding some dialogue if I have the time.
 
 
 
