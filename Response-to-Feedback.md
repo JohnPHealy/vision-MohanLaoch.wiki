@@ -1,0 +1,13 @@
+# Response to initial concept feedback
+
+"Be careful about implementation, you don't want the game to be you walk into a room, switch views and finish." - I decided that the first level would be to swap views to introduce the mechanic. However, the second has a puzzle to test the players understanding of it.
+
+"The lack of clarity of how limited the "ideal" vision thing is; is it on a timer and if so how long does it last and how often can you use it? Or is it like an energy bar and if so how do you recharge it?" - It has limited uses and has a timer varying on the level.
+
+"have enemies be in places that are only there if your in the dystopian one or the dream/good one" - I felt that enemies didn't suit the narrative aspect I was going for however, if I was to continue development on this game in later levels I would introduce enemies. 
+
+"I wasn't sure how the player would switch views? is it a timed powerup? a place you need to go? I would like to know more" - The player swaps views by pressing "V". It swaps views by turning objects on and off. It is timed.
+
+"Some puzzles that you have to do in both the "ideal" and "unideal" world, e.g. changing something in the "unideal" world to make the vision in the "ideal" world different" - 
+
+"Perhaps design levels where you need to fix the problems to get out, rather than just changing to the finished product. The player can see what the finish and ideal version looks like but they have to solve puzzles to get to that ideal world by fixing the bad one." - 
