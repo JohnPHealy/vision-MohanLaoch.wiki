@@ -29,3 +29,32 @@
 "Perhaps design levels where you need to fix the problems to get out, rather than just changing to the finished product. The player can see what the finish and ideal version looks like but they have to solve puzzles to get to that ideal world by fixing the bad one." 
 
 - Similar to the above feedback, given my current skill level I wasn't 100% sure how I could do this.
+
+# Response to playtesting feedback
+
+Mouse sensitivity issue
+
+- I messed around with the mouse sensitivity with the help of someone playtesting my level.
+
+
+No Jump
+
+-
+
+
+Enemies
+
+-
+
+
+"Some navigation that requires releasing V. You could just put a paperweight on V and do the whole thing"
+
+-
+
+
+"maybe a bit more knowledge on why where im walking around"
+
+-
+
+
+
