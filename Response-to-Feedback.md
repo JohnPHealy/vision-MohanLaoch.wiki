@@ -23,9 +23,9 @@
 
 "Some puzzles that you have to do in both the "ideal" and "unideal" world, e.g. changing something in the "unideal" world to make the vision in the "ideal" world different" 
 
-- 
+- I played around with this for a while and the puzzles in the second scene was the closest I could get to this with my current skill level. Though moving an object and having another move in the other world would have been very cool.
 
 
 "Perhaps design levels where you need to fix the problems to get out, rather than just changing to the finished product. The player can see what the finish and ideal version looks like but they have to solve puzzles to get to that ideal world by fixing the bad one." 
 
-- 
+- Similar to the above feedback, given my current skill level I wasn't 100% sure how I could do this.
