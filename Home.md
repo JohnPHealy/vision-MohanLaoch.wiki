@@ -18,4 +18,6 @@ I then created the forest, using trees and bridges from an asset pack. Finally, 
 
 To create the dilapidated city I firstly got a number of buildings from an asset pack and re-sized them to sit the scale of the scene. I then added bushes to the buildings to look like nature was taken over. Finally, I created a sewer pipe entrance and iron bars with pro-builder for the end of the level.
 
+### 2nd level creation
+
 The second level would be a sewer in the "unideal" world and a gemstone mine in the "ideal" world.
