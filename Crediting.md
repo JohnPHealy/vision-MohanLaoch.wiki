@@ -9,3 +9,7 @@ Crystals - https://assetstore.unity.com/packages/3d/environments/fantasy/translu
 
 Audio:
 
+1st Scene Music - https://www.youtube.com/watch?v=ntSB0KZmSI0&t=116s
+
+2nd Scene Music - https://www.youtube.com/watch?v=H0U5YfStWaw&t=20s
+
