@@ -16,6 +16,6 @@ Firstly I laid out the ground that stays consistent between both levels.
 
 I then created the forest, using trees and bridges from an asset pack. Finally, for the end of the forest, I created an entrance to the mine. I used the log prefab from an asset pack and reshaped it so that it could be used as a wooden support structure that you'd find in a mine or at the entrance. I placed some rocks around it too to make it look a bit more appealing.
 
-To create the dilapidated city I firstly got a number of buildings from an asset pack from 
+To create the dilapidated city I firstly got a number of buildings from an asset pack and re-sized them to sit the scale of the scene. I then added bushes to the buildings to look like nature was taken over. Finally, I created a sewer pipe entrance and iron bars with pro-builder for the end of the level.
 
 The second level would be a sewer in the "unideal" world and a gemstone mine in the "ideal" world.
