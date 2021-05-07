@@ -21,3 +21,7 @@ To create the dilapidated city I firstly got a number of buildings from an asset
 ### 2nd level creation
 
 The second level would be a sewer in the "unideal" world and a gemstone mine in the "ideal" world.
+
+To create the second level I followed my plan that I'd made of the basic shape. I firstly built the mine section, making sure that I kept the sewer level that you would be swapping to while traversing around it.
+
+When creating the sewer level I built it out in sections. Firstly I created sections of the sewer so that I could build it in pieces. Any other parts of it I would be able to edit separately later.
