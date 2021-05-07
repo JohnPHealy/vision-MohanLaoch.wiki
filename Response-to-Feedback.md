@@ -66,4 +66,6 @@ Enemies
 
 - I added audio indicators to getting the keys and using the actual mechanic.
 
+"at the start i didn't know what do to and walked into the water pond and couldn't get out"
 
+- I double checked the tag of the pond, and changed it back to what it was meant to be.
