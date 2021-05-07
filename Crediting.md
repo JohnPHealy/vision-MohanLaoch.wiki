@@ -14,3 +14,5 @@ Crystals - https://assetstore.unity.com/packages/3d/environments/fantasy/translu
 2nd Scene Music - https://www.youtube.com/watch?v=H0U5YfStWaw&t=20s
 
 Vision Change Sound - https://freesound.org/people/PaulDihor/sounds/276912/
+
+Door Opening Audio - https://www.youtube.com/watch?v=Fq7DqSQRHVg
