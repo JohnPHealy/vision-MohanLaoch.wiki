@@ -56,5 +56,14 @@ Enemies
 
 - I plan on adding some dialogue if I have the time.
 
+# Response to feedback on 06/05/2021
+
+"I wasnt sure if the text about protecting the world was the end or not. I guess just add a button or something to reset the game or something that says 'the end'"
+
+- I added a small cutscene like function to the end that at the end of it would re-start the game.
+
+"If you have time maybe add a little ui that pops up when you pick up the yellow and blue orbs that say something like 'A door opened'?"
+
+- I added audio indicators to getting the keys and using the actual mechanic.
 
 
