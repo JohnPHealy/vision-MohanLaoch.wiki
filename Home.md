@@ -25,3 +25,9 @@ The second level would be a sewer in the "unideal" world and a gemstone mine in 
 To create the second level I followed my plan that I'd made of the basic shape. I firstly built the mine section, making sure that I kept the sewer level that you would be swapping to while traversing around it.
 
 When creating the sewer level I built it out in sections. Firstly I created sections of the sewer so that I could build it in pieces. Any other parts of it I would be able to edit separately later.
+
+# The "Ideal Vision" Mechanic
+
+After getting the mechanic initially working I then had to add a timer and I had to give a select amount of uses to ensure that the player couldn't just put a paperweight onto "V" and complete the entire level.
+
+After which I realised that the player could get trapped within buildings and just stay in them. This took a lot of the immersion out of the game and I wasn't happy with that. Though it took a very long time, through the use of clever coding now whenever the player comes out of the ideal world the code will check to see if the player is in a collision with buildings and other objects tagged with the tag "objects". If they are the player will be sent back to the beginning of the level.
