@@ -1,6 +1,6 @@
 ### Asset Packs Used:
 
-Trees and Bushes - https://assetstore.unity.com/packages/3d/environments/fantasy/glowing-forest-79686
+Trees, Bushes and Lanterns - https://assetstore.unity.com/packages/3d/environments/fantasy/glowing-forest-79686
 
 Buildings - https://assetstore.unity.com/packages/3d/environments/urban/city-voxel-pack-136141
 
